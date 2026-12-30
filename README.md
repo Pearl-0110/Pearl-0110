@@ -3,7 +3,7 @@
 <div align="center">
 
 <!-- Upload your banner to github.com/Pearl-0110/Pearl-0110 and update the src URL below -->
-<img src="https://github.com/Pearl-0110/pearl-agnihotri01/blob/main/pearl-github-banner%2003.png" width="100%" alt="Pearl Agnihotri GitHub Banner"/>
+<img src="https://github.com/Pearl-0110/pearl-agnihotri01/blob/main/pearl-github-banner%2002.png" width="100%" alt="Pearl Agnihotri GitHub Banner"/>
 
 ---
 
